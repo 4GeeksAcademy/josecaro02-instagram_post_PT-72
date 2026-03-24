@@ -1,0 +1,37 @@
+*{
+    color: black;
+}
+
+h1 {
+    color:blueviolet
+}
+
+.titulo-azul-clarito{
+    color: aqua;
+    background-color: chartreuse;
+}
+
+#cuarto-titulo{
+    border: 5px solid rebeccapurple;
+    color: red;
+    padding: 20px 15px 40px 50px;
+    margin: 50px 40px 90px 45px
+}
+
+h1{
+    color: darkblue ;
+}
+
+h1:hover{
+    background-color: violet;
+}
+
+.tres-titulos{
+    display: flex;
+    justify-content: space-between;
+}
+
+.icono-instagram{
+    font-size: 50px;
+    color: deeppink;
+}
